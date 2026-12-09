@@ -16,7 +16,12 @@
   - 手動で再公開したいときは REST で dispatch する（このセッション環境では GraphQL が使えないため `gh workflow run` は不可）:
     `gh api -X POST repos/ssassaki1204-lgtm/zerobase-sendai-site/actions/workflows/deploy.yml/dispatches -f ref=main`
   - 結果の確認: `gh api repos/ssassaki1204-lgtm/zerobase-sendai-site/actions/runs --jq '.workflow_runs[0]|[.status,.conclusion]'`
-- 編集の流れ：このリポジトリの `main` を編集して push する → Actions の成功を確認する → オーナーに「反映済み」と伝える（オーナーの作業は不要。スマホから依頼できる）
+- 編集の流れ（オーナーの希望：**公開前に必ずプレビューを見せる**）:
+  1. `preview/<内容>` ブランチで編集して push する（`main` 以外は自動公開されない）
+  2. PC幅とスマホ幅のスクリーンショットを撮って送り、OKをもらう（固定ヘッダー `.hd` と下部バー `.bar` は隠して撮る）
+  3. OKが出たら `main` に fast-forward で取り込んで push する → Actions の成功を確認する → 公開中のページで変更が出ていることを確認し、オーナーに「反映済み」と伝える
+  - オーナーの作業は不要で、スマホから依頼できる
+  - このセッション環境からは、リモートのブランチを削除できない（プロキシが拒否する）。残ったプレビュー用ブランチはそのままでよい
 - 予備の公開コマンド（Actions が使えないときだけ。オーナーのMacで、どこからでも実行できる。GitHubから最新の `main` を取ってきて公開する）:
   ```
   cd /tmp && rm -rf zerobase-sendai-site-main zb.zip && curl -fsSL -o zb.zip https://github.com/ssassaki1204-lgtm/zerobase-sendai-site/archive/refs/heads/main.zip && unzip -q zb.zip && cd zerobase-sendai-site-main/site && firebase deploy --only hosting --project zero-base-sendai
