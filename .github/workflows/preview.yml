@@ -1,0 +1,25 @@
+# preview/ で始まるブランチが更新されたら、確認用URL（Firebase のプレビューチャンネル）に公開する
+# 本番（https://zero-base-sendai.web.app）には影響しない。確認用URLは7日で期限切れになる
+name: Preview on Firebase Hosting
+
+on:
+  push:
+    branches: ["preview/**"]
+  workflow_dispatch:
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: deploy
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_ZERO_BASE_SENDAI }}
+          projectId: zero-base-sendai
+          channelId: preview
+          expires: 7d
+          entryPoint: site
+      - name: Show preview URL
+        run: echo "PREVIEW_URL=${{ steps.deploy.outputs.details_url }}"
