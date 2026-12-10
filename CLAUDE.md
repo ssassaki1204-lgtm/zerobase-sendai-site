@@ -19,6 +19,9 @@
 - 編集の流れ（オーナーの希望：**公開前に必ずプレビューを見せる**）:
   1. `preview/<内容>` ブランチで編集して push する（`main` 以外は自動公開されない）
   2. PC幅とスマホ幅のスクリーンショットを撮って送り、OKをもらう（固定ヘッダー `.hd` と下部バー `.bar` は隠して撮る）
+     - push すると `.github/workflows/preview.yml` が確認用URL（Firebase のプレビューチャンネル `preview`、7日で期限切れ）に公開する。本番には影響しない
+     - URLは Actions のログの `PREVIEW_URL=` の行で確認する（2026-12-10時点: https://zero-base-sendai--preview-hs5jmmum.web.app ）。オーナーには画像と一緒にこのURLを渡す
+     - ログの取得: `gh api repos/ssassaki1204-lgtm/zerobase-sendai-site/actions/jobs/<job_id>/logs | grep PREVIEW_URL`
   3. OKが出たら `main` に fast-forward で取り込んで push する → Actions の成功を確認する → 公開中のページで変更が出ていることを確認し、オーナーに「反映済み」と伝える
   - オーナーの作業は不要で、スマホから依頼できる
   - このセッション環境からは、リモートのブランチを削除できない（プロキシが拒否する）。残ったプレビュー用ブランチはそのままでよい
