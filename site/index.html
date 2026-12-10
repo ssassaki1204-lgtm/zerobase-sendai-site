@@ -318,13 +318,22 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .rows b{font:italic 800 1.8rem/1 var(--f-cd);font-variant-numeric:tabular-nums}
 .rows small{grid-column:1/-1;color:var(--bone-muted);font-size:.74rem}
 .fine{margin-top:14px;font-size:.74rem;color:var(--bone-muted);display:grid;gap:.15rem}
+/* グランドオープン */
+.s-go{position:relative;overflow:hidden;background:var(--ink);text-align:center;padding-block:clamp(96px,12vw,150px) clamp(40px,6vw,72px)}
+.go-lead{font-weight:900;font-size:clamp(1.15rem,3.2vw,1.8rem);line-height:1.3}
+.go-title{font-weight:900;font-size:clamp(2.7rem,10vw,6.2rem);line-height:1.1;color:var(--accent);margin-top:.12em;letter-spacing:.02em}
+.go-date{margin-top:clamp(14px,2.4vw,26px);background:var(--accent);color:var(--accent-ink);transform:skewY(-2.4deg);padding:.15em 0}
+.go-in2{display:inline-flex;align-items:center;gap:clamp(10px,2.4vw,22px);transform:skewY(2.4deg)}
+.go-date b{font:italic 800 clamp(6.2rem,27vw,14rem)/.9 var(--f-cd);letter-spacing:-.01em}
+.go-dw{display:grid;justify-items:start;text-align:left}
+.go-dw i{font:italic 800 clamp(2.2rem,8.5vw,4.8rem)/1 var(--f-cd)}
+.go-dw small{font:italic 800 clamp(1.2rem,4.2vw,2.3rem)/1 var(--f-cd);margin-top:.15em}
+.s-go+.s-pre{padding-top:clamp(56px,7vw,90px)}
 /* プレオープン */
 .s-pre{background:linear-gradient(#0a0a0a,#131312)}
-.pre-grand{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.2em .8em;margin-top:22px;background:var(--accent);color:var(--accent-ink);padding:.35em .9em;font-weight:900;font-size:clamp(.95rem,2.2vw,1.15rem)}
-.pre-grand b{font:italic 800 clamp(1.6rem,4.4vw,2.4rem)/1 var(--f-cd)}
-.pre-grand small{font-size:.55em;margin-left:.3em}
 .pre-top{display:grid;gap:18px;margin-top:clamp(28px,4vw,40px);align-items:center}
 @media(min-width:800px){.pre-top{grid-template-columns:auto 1fr;gap:36px}}
+.pre-free small{display:block;font-size:.3em;letter-spacing:.06em;margin-bottom:.35em}
 .pre-free{justify-self:start;background:#fff;color:var(--bone-ink);font-size:clamp(2.6rem,8vw,4.6rem);font-weight:900;line-height:1;padding:.2em .45em;letter-spacing:.04em}
 .pre-desc b{display:block;color:var(--accent);font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:900;line-height:1.3}
 .pre-desc p{font-size:clamp(.95rem,2vw,1.15rem);font-weight:700;line-height:1.7;margin-top:.3em}
@@ -601,6 +610,17 @@ html.lock{overflow:hidden}
 <div class="mq-wrap" aria-hidden="true"><div class="mq mq2"><div class="mq-in" id="mq2"><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span></div></div><div class="mq"><div class="mq-in" id="mq"><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span></div></div></div>
 
 
+<!-- ▼▼▼ グランドオープン ▼▼▼ -->
+<!-- オープン日が変わったら「1.10」「2027」で検索して、ページ内をすべて直す -->
+<section class="s-go" id="grandopen">
+  <div class="go-in" data-rv>
+    <p class="go-lead">オープン日決定<span class="ex">！</span></p>
+    <h2 class="go-title">グランドオープン</h2>
+    <p class="go-date" aria-label="2027年1月10日（日）"><span class="go-in2"><b>1.10</b><span class="go-dw"><i>SUN</i><small>2027</small></span></span></p>
+  </div>
+</section>
+
+
 <!-- ▼▼▼ プレオープン（無料開放） ▼▼▼ -->
 <!-- 日程・時間枠は下の <li> を直す。グランドオープン日は「1.10」「2027」で検索してすべて直す -->
 <section class="sec s-pre" id="preopen">
@@ -608,9 +628,8 @@ html.lock{overflow:hidden}
   <div class="w">
     <p class="eyebrow" data-rv>Pre Open</p>
     <h2 class="h2 split">プレオープン詳細</h2>
-    <p class="pre-grand" data-rv>グランドオープン <b>2027.1.10<small>SUN</small></b></p>
     <div class="pre-top" data-rv>
-      <p class="pre-free">無料開放</p>
+      <p class="pre-free"><small>プレオープン期間中は</small>無料開放</p>
       <div class="pre-desc"><b>マシン・器具 使い放題<span class="ex">！</span></b><p>自由にトレーニングできます<br>1枠60分・完全予約制・<em>各枠5名まで</em></p></div>
     </div>
     <ul class="pre-sched" data-rv>
@@ -758,7 +777,7 @@ html.lock{overflow:hidden}
     <h2 class="h2 split">体験・入会の流れ</h2>
     <p class="notice" data-rv><span class="en">Notice</span><b>プレオープン（無料開放）の予約は公式LINEから。</b><span>受付開始：12月16日（水）20:00〜</span></p>
     <ol class="flow">
-      <li data-rv style="--i:0"><h3>公式LINEに登録</h3><p>プレオープンのご予約や体験開始日など、最新情報をLINEでお届けします。</p></li>
+      <li data-rv style="--i:0"><h3>公式LINEに登録</h3><p>プレオープンのご予約など、最新情報をLINEでお届けします。</p></li>
       <li data-rv style="--i:1"><h3>体験を予約</h3><p>受付開始後、ご希望の日時で体験をご予約いただけます。</p></li>
       <li data-rv style="--i:2"><h3>体験セッション</h3><p>60分のセミパーソナルを体験。運動経験がなくても大丈夫です。</p></li>
       <li data-rv style="--i:3"><h3>ご入会</h3><p>通うペースに合わせてプランを選び、スタートします。</p></li>
@@ -780,7 +799,7 @@ html.lock{overflow:hidden}
         <div class="cp-head"><span class="en">ZERO BASE SENDAI</span><h3>オープンキャンペーン</h3></div>
 
         <div class="cp-box">
-          <p class="cp-bar"><span class="no">1</span>初回体験60分</p>
+          <p class="cp-bar"><span class="no">1</span>初回体験60分<span class="badge">1.10 グランドオープン後〜</span></p>
           <div class="cp-row">
             <div class="what"><b>ビジター<wbr>通常料金</b><span class="cp-pill">初回体験のみ</span></div>
             <div class="cp-val"><span class="cp-was"><s>4,400</s>円</span><span class="cp-now">2,000<small>円</small></span></div>
@@ -802,7 +821,7 @@ html.lock{overflow:hidden}
           </div>
         </div>
 
-        <p class="cp-foot">2027年1月10日（日）グランドオープン！<br>体験開始日、ご入会の詳細は<wbr>決まり次第ご案内します</p>
+        <p class="cp-foot">2027年1月10日（日）グランドオープン<span class="ex">！</span></p>
       </div>
 
       <h3 class="std-h" data-rv>その他の料金</h3>
@@ -876,7 +895,7 @@ html.lock{overflow:hidden}
       <details><summary>大会に出るつもりがなくても通えますか？</summary><p>もちろんです。運動不足の解消、ダイエット、仲間づくりなど、通う目的は人それぞれです。</p></details>
       <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。プレオープン（無料開放）のご予約は、12月16日（水）20:00から公式LINEで受け付けます。</p></details>
       <details><summary>自主練はいつできますか？</summary><p>自主練は、営業時間内のスタッフ在駐時間のみご利用いただけます。完全予約制です。</p></details>
-      <details><summary>オープンはいつですか？</summary><p>2027年1月10日（日）にグランドオープンします。その前に、12月26日（土）から1月6日（水）までの7日間、プレオープンとしてジムを無料開放します（完全予約制・各枠5名まで）。ご予約は12月16日（水）20:00から公式LINEで受け付けます。</p></details>
+      <details><summary>駐車場はありますか？</summary><p>駐車場は3台分ご用意しております。駐車場が埋まっている場合は、近隣のコインパーキングをご使用ください。</p></details>
     </div>
   </div>
 </section>
@@ -889,7 +908,7 @@ html.lock{overflow:hidden}
     <div class="act-box">
       <p class="eyebrow" data-rv>Action</p>
       <h2 class="split">まずは、<br>公式<em>LINE</em>から。</h2>
-      <p data-rv>プレオープンのご予約は、12月16日（水）20:00から公式LINEで受け付けます。体験開始日などの最新情報も、LINEでいち早くお知らせします。ご質問もお気軽にどうぞ。</p>
+      <p data-rv>プレオープンのご予約は、12月16日（水）20:00から公式LINEで受け付けます。最新情報も、LINEでいち早くお知らせします。ご質問もお気軽にどうぞ。</p>
       <div class="acts" style="margin-top:2.2rem" data-rv>
         <a class="btn btn-y" href="https://lin.ee/ShvPHxf" target="_blank" rel="noopener" data-magnet>公式LINEに登録する <span class="arrow">↗</span></a>
         <a class="btn btn-line" href="https://www.instagram.com/zero.base.sendai/" target="_blank" rel="noopener">Instagramを見る <span class="arrow">↗</span></a>
