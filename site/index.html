@@ -338,6 +338,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pre-desc b{display:block;color:var(--accent);font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:900;line-height:1.3}
 .pre-desc p{font-size:clamp(.95rem,2vw,1.15rem);font-weight:700;line-height:1.7;margin-top:.3em}
 .pre-desc em{font-style:normal;color:var(--accent)}
+.pre-who{margin-top:clamp(28px,4vw,44px)}
+.pre-who h3{font-size:clamp(1.5rem,4vw,2.3rem);font-weight:900;line-height:1.3}
+.pre-who h3 em{font-style:normal;color:var(--accent)}
+.pre-who ul{display:grid;gap:10px;margin-top:16px}
+@media(min-width:700px){.pre-who ul{grid-template-columns:1fr 1fr}}
+.pre-who li{display:flex;align-items:center;gap:.8em;background:var(--soft);border-left:4px solid var(--accent);padding:.95em 1.1em;font-weight:700;font-size:clamp(1rem,2.2vw,1.15rem);line-height:1.5}
+.pre-who li::before{content:"";flex:none;width:1.4em;height:1.4em;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%230a0a0a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/72% no-repeat}
 .pre-sched{margin-top:clamp(24px,3.4vw,36px);border:2px solid var(--accent);padding:clamp(6px,1.4vw,14px) clamp(12px,2.4vw,30px)}
 .pre-sched li{display:grid;grid-template-columns:clamp(120px,22vw,220px) minmax(0,1fr);gap:10px clamp(12px,2vw,24px);align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .pre-sched li:last-child{border-bottom:0}
@@ -630,7 +637,16 @@ html.lock{overflow:hidden}
     <h2 class="h2 split">プレオープン詳細</h2>
     <div class="pre-top" data-rv>
       <p class="pre-free"><small>プレオープン期間中は</small>無料開放</p>
-      <div class="pre-desc"><b>マシン・器具 使い放題<span class="ex">！</span></b><p>自由にトレーニングできます<br>1枠60分・完全予約制・<em>各枠5名まで</em></p></div>
+      <div class="pre-desc"><b>マシン・器具 使い放題<span class="ex">！</span></b><p>自由にトレーニングできます<br>1枠60分・完全予約制<br><em>各枠5名まで・お一人様2回まで</em></p></div>
+    </div>
+    <div class="pre-who" data-rv>
+      <h3>こんな方、<em>大集合</em><span class="ex">！</span></h3>
+      <ul>
+        <li>1月の大阪HYROXに出場する方</li>
+        <li>まずはマシン・器具を使ってみたい方</li>
+        <li>とりあえずHYROXが気になる方</li>
+        <li>新しい自分を発見したい方</li>
+      </ul>
     </div>
     <ul class="pre-sched" data-rv>
         <li><span class="pre-day">12.26<small>SAT</small></span><span class="pre-slots"><span>10:00-11:00</span><span>13:00-14:00</span></span></li>
@@ -893,7 +909,7 @@ html.lock{overflow:hidden}
       <details open><summary>運動初心者でも参加できますか？</summary><p>はい。運動初心者の方から大会出場を目指す方まで、自分のペースで取り組めます。セミパーソナル形式なので、トレーナーが様子を見ながら進めます。みんなで一緒に汗をかきましょう。</p></details>
       <details><summary>HYROX（ハイロックス）とは何ですか？</summary><p>「走る<span class="x">×</span>トレーニング」のフィットネスレースです。1kmのランと1種目のワークアウトを交互に8回繰り返し、合計8kmのランと8種目に挑戦します。</p></details>
       <details><summary>大会に出るつもりがなくても通えますか？</summary><p>もちろんです。運動不足の解消、ダイエット、仲間づくりなど、通う目的は人それぞれです。</p></details>
-      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。プレオープン（無料開放）のご予約は、12月16日（水）20:00から公式LINEで受け付けます。</p></details>
+      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。プレオープン（無料開放）のご予約は、12月16日（水）20:00から公式LINEで受け付けます（お一人様2回まで）。</p></details>
       <details><summary>自主練はいつできますか？</summary><p>自主練は、営業時間内のスタッフ在駐時間のみご利用いただけます。完全予約制です。</p></details>
       <details><summary>駐車場はありますか？</summary><p>駐車場は3台分ご用意しております。駐車場が埋まっている場合は、近隣のコインパーキングをご使用ください。</p></details>
     </div>
