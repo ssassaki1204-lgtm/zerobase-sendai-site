@@ -387,6 +387,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cp-plan .cp-was{color:var(--bone-muted)}
 .cp-plan .cp-now{font-size:clamp(2.8rem,8vw,4.4rem)}
 .cp-plan .cp-pill{font-size:clamp(.92rem,2vw,1.1rem)}
+.cp-notes{margin-top:10px;background:var(--bone-card);color:var(--bone-ink);border-radius:0 0 10px 10px;padding:clamp(12px,2vw,18px) clamp(14px,2.4vw,24px);display:grid;gap:.25em;font-size:clamp(.86rem,1.9vw,1.02rem);font-weight:700;line-height:1.55}
+.cp-notes li{padding-left:1.4em;text-indent:-1.4em}
+.cp-notes li::before{content:"※ "}
 .cp-foot{text-align:center;font-size:clamp(1rem,2.6vw,1.45rem);font-weight:900;line-height:1.5;padding-top:.2em}
 .cp-foot{word-break:keep-all}
 .std-h{margin-top:clamp(40px,6vw,64px);font-size:1.15rem;font-weight:700}
@@ -834,6 +837,12 @@ html.lock{overflow:hidden}
               <div class="cp-plan"><span class="cp-pill">月4回プラン</span><span class="cp-was">通常 <s>14,000</s>円/月</span><span class="cp-now">12,000<small>円/月</small></span><span class="cp-pill">1回あたり 3,000円</span></div>
               <div class="cp-plan"><span class="cp-pill">月8回プラン</span><span class="cp-was">通常 <s>22,000</s>円/月</span><span class="cp-now">20,000<small>円/月</small></span><span class="cp-pill">1回あたり 2,500円</span></div>
             </div>
+            <ul class="cp-notes">
+              <li>4か月目以降は通常料金に戻ります。</li>
+              <li>最低6か月間はプランをご継続いただきます。</li>
+              <li>月額プランの未消化回数は繰り越しできません。</li>
+              <li>入会から6か月以内に退会された場合は、キャンペーン適用分の差額を別途いただきます。</li>
+            </ul>
           </div>
         </div>
 
