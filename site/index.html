@@ -354,7 +354,25 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pre-slots span{border:2px solid var(--paper);font:600 clamp(1.05rem,2.4vw,1.5rem)/1 var(--f-cd);padding:.35em .55em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pre-cta{margin-top:clamp(20px,3vw,28px);background:var(--accent);color:var(--accent-ink);display:grid;gap:16px;justify-items:center;text-align:center;padding:clamp(20px,3.4vw,34px)}
 .pre-cta p{font-size:clamp(.95rem,2.6vw,1.4rem);font-weight:900;line-height:1.4}
-.pre-cta b{display:block;font:italic 800 clamp(2rem,7vw,4.2rem)/1 var(--f-cd);margin-top:.2em;white-space:nowrap}
+.pre-cta b{display:block;font-size:clamp(2rem,7vw,3.6rem);font-weight:900;line-height:1.1;margin-top:.2em;white-space:nowrap}
+.pre-news{margin-top:clamp(24px,3.6vw,40px);border:3px solid var(--accent);background:#000;text-align:center;overflow:hidden}
+.pn-thanks{padding:clamp(20px,3.4vw,34px) 16px clamp(14px,2.4vw,22px);border-bottom:1px solid var(--line)}
+.pn-thanks .en{display:block;font:800 clamp(.9rem,2.2vw,1.2rem)/1 var(--f-cd);letter-spacing:.3em}
+.pn-thanks h3{font-size:clamp(2.4rem,9vw,4.8rem);font-weight:900;line-height:1.1;margin-top:.15em}
+.pn-thanks h3 em,.pn-add h3 em{font-style:normal;color:var(--accent);font-size:1.18em}
+.pn-thanks p{font-size:clamp(1rem,2.6vw,1.35rem);font-weight:900;line-height:1.5;margin-top:.4em}
+.pn-add{padding:clamp(18px,3vw,30px) 16px clamp(22px,3.4vw,34px)}
+.pn-add .kick{font-size:clamp(1.05rem,2.8vw,1.5rem);font-weight:900}
+.pn-add h3{font-size:clamp(2.4rem,9vw,4.8rem);font-weight:900;line-height:1.1;margin-top:.1em}
+.pn-cap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.25em .45em;margin-top:.5em;font-size:clamp(1.2rem,3.6vw,2rem);font-weight:900}
+.pn-cap s{font:800 1.5em/1 var(--f-cd);color:var(--muted);text-decoration-thickness:.08em}
+.pn-cap b{font:800 2.6em/1 var(--f-cd);color:var(--accent)}
+.pn-cap .to{color:var(--muted);font-weight:400}
+.pre-legend{margin-top:clamp(24px,3.4vw,36px);display:flex;align-items:center;gap:.6em;font-weight:900;font-size:clamp(.95rem,2.2vw,1.15rem)}
+.pre-legend i{display:inline-block;background:var(--accent);color:var(--accent-ink);font:800 .85em/1 var(--f-cd);font-style:normal;padding:.35em .6em}
+.pre-legend+.pre-sched{margin-top:10px}
+.pre-slots span.add{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);position:relative}
+.pre-slots span.add::before{content:"追加";font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:.62em;line-height:1;margin-right:.45em;vertical-align:.12em}
 .pre-note{margin-top:14px;font-size:.78rem;color:var(--muted);text-align:center}
 @media(max-width:560px){.pre-sched li{grid-template-columns:1fr;gap:8px}.pre-day{justify-self:start;min-width:150px}.pre-slots{gap:6px}.pre-slots span{font-size:clamp(.88rem,4.2vw,1rem);padding:.4em .45em;border-width:1.5px}}
 /* オープンキャンペーン */
@@ -617,7 +635,7 @@ html.lock{overflow:hidden}
 
 
 <!-- ▼▼▼ 流れる帯 ▼▼▼ -->
-<div class="mq-wrap" aria-hidden="true"><div class="mq mq2"><div class="mq-in" id="mq2"><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span></div></div><div class="mq"><div class="mq-in" id="mq"><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span></div></div></div>
+<div class="mq-wrap" aria-hidden="true"><div class="mq mq2"><div class="mq-in" id="mq2"><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span><span>ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> ZERO BASE SENDAI <i>●</i> Grand Open 2027.1.10 <i>●</i> Pre Open 12.26 <i>●</i> 追加枠 受付中 <i>●</i> 宮城野原 <i>●</i> Run × Training <i>●</i> </span></div></div><div class="mq"><div class="mq-in" id="mq"><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span><span>Run × Training <i>●</i> From Zero <i>●</i> Semi-Personal <i>●</i> HYROX <i>●</i> Sendai <i>●</i> 大人の部活 <i>●</i> </span></div></div></div>
 
 
 <!-- ▼▼▼ グランドオープン ▼▼▼ -->
@@ -638,9 +656,13 @@ html.lock{overflow:hidden}
   <div class="w">
     <p class="eyebrow" data-rv>Pre Open</p>
     <h2 class="h2 split">プレオープン詳細</h2>
+    <div class="pre-news" data-rv>
+      <div class="pn-thanks"><span class="en">PRE OPEN</span><h3><em>満枠</em>御礼<span class="ex">！</span></h3><p>たくさんのご予約、ありがとうございます！</p></div>
+      <div class="pn-add"><p class="kick">ご好評につき</p><h3><em>追加枠</em>決定<span class="ex">！</span></h3><p class="pn-cap">全枠 <s>5</s><span class="to">→</span><b>8</b>名に増員！</p></div>
+    </div>
     <div class="pre-top" data-rv>
       <p class="pre-free"><small>プレオープン期間中は</small>無料開放</p>
-      <div class="pre-desc"><b>マシン・器具 使い放題<span class="ex">！</span></b><p>自由にトレーニングできます<br>1枠60分・完全予約制<br><em>各枠5名まで・お一人様2回まで</em></p></div>
+      <div class="pre-desc"><b>マシン・器具 使い放題<span class="ex">！</span></b><p>自由にトレーニングできます<br>1枠60分・完全予約制<br><em>各枠8名まで（増員）・お一人様2回まで</em></p></div>
     </div>
     <div class="pre-who" data-rv>
       <h3>こんな方、<em>大集合</em><span class="ex">！</span></h3>
@@ -651,17 +673,18 @@ html.lock{overflow:hidden}
         <li>新しい自分を発見したい方</li>
       </ul>
     </div>
+    <p class="pre-legend" data-rv><i>追加</i>＝ 追加枠（各1時間）</p>
     <ul class="pre-sched" data-rv>
         <li><span class="pre-day">12.26<small>SAT</small></span><span class="pre-slots"><span>10:00-11:00</span><span>13:00-14:00</span></span></li>
-        <li><span class="pre-day">12.27<small>SUN</small></span><span class="pre-slots"><span>13:00-14:00</span><span>15:00-16:00</span></span></li>
-        <li><span class="pre-day">12.29<small>TUE</small></span><span class="pre-slots"><span>14:00-15:00</span><span>16:00-17:00</span><span>18:00-19:00</span></span></li>
+        <li><span class="pre-day">12.27<small>SUN</small></span><span class="pre-slots"><span>13:00-14:00</span><span>15:00-16:00</span><span class="add">18:00-19:00</span></span></li>
+        <li><span class="pre-day">12.29<small>TUE</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>14:00-15:00</span><span>16:00-17:00</span><span>18:00-19:00</span></span></li>
         <li><span class="pre-day">12.30<small>WED</small></span><span class="pre-slots"><span>9:00-10:00</span><span>11:00-12:00</span><span>14:00-15:00</span></span></li>
-        <li><span class="pre-day">1.4<small>MON</small></span><span class="pre-slots"><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
-        <li><span class="pre-day">1.5<small>TUE</small></span><span class="pre-slots"><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
+        <li><span class="pre-day">1.4<small>MON</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
+        <li><span class="pre-day">1.5<small>TUE</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
         <li><span class="pre-day">1.6<small>WED</small></span><span class="pre-slots"><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
     </ul>
     <div class="pre-cta" data-rv>
-      <p>プレオープンの予約受付は公式LINEから<b>12.16 WED 20:00 START</b></p>
+      <p>追加枠も、公式LINEで<b>予約受付中！</b></p>
       <a class="btn btn-k" href="https://lin.ee/ShvPHxf" target="_blank" rel="noopener">公式LINEに登録する <span class="arrow">↗</span></a>
     </div>
     <p class="pre-note" data-rv>※プレオープン期間中は、ご使用いただけないマシン・器具もございます。あらかじめご了承ください。</p>
@@ -794,7 +817,7 @@ html.lock{overflow:hidden}
   <div class="w">
     <p class="eyebrow" data-rv>Flow</p>
     <h2 class="h2 split">体験・入会の流れ</h2>
-    <p class="notice" data-rv><span class="en">Notice</span><b>プレオープン（無料開放）の予約は公式LINEから。</b><span>受付開始：12月16日（水）20:00〜</span></p>
+    <p class="notice" data-rv><span class="en">Notice</span><b>プレオープン（無料開放）は満枠御礼！追加枠を公式LINEで受付中です。</b><span>全枠5名→8名に増員</span></p>
     <ol class="flow">
       <li data-rv style="--i:0"><h3>公式LINEに登録</h3><p>プレオープンのご予約など、最新情報をLINEでお届けします。</p></li>
       <li data-rv style="--i:1"><h3>体験を予約</h3><p>受付開始後、ご希望の日時で体験をご予約いただけます。</p></li>
@@ -918,7 +941,7 @@ html.lock{overflow:hidden}
       <details open><summary>運動初心者でも参加できますか？</summary><p>はい。運動初心者の方から大会出場を目指す方まで、自分のペースで取り組めます。セミパーソナル形式なので、トレーナーが様子を見ながら進めます。みんなで一緒に汗をかきましょう。</p></details>
       <details><summary>HYROX（ハイロックス）とは何ですか？</summary><p>「走る<span class="x">×</span>トレーニング」のフィットネスレースです。1kmのランと1種目のワークアウトを交互に8回繰り返し、合計8kmのランと8種目に挑戦します。</p></details>
       <details><summary>大会に出るつもりがなくても通えますか？</summary><p>もちろんです。運動不足の解消、ダイエット、仲間づくりなど、通う目的は人それぞれです。</p></details>
-      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。プレオープン（無料開放）のご予約は、12月16日（水）20:00から公式LINEで受け付けます（お一人様2回まで）。</p></details>
+      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。プレオープン（無料開放）は、ご好評につき追加枠を公式LINEで受付中です（お一人様2回まで）。</p></details>
       <details><summary>自主練はいつできますか？</summary><p>自主練は、営業時間内のスタッフ在駐時間のみご利用いただけます。完全予約制です。</p></details>
       <details><summary>駐車場はありますか？</summary><p>駐車場は3台分ご用意しております。駐車場が埋まっている場合は、近隣のコインパーキングをご使用ください。</p></details>
     </div>
@@ -933,7 +956,7 @@ html.lock{overflow:hidden}
     <div class="act-box">
       <p class="eyebrow" data-rv>Action</p>
       <h2 class="split">まずは、<br>公式<em>LINE</em>から。</h2>
-      <p data-rv>プレオープンのご予約は、12月16日（水）20:00から公式LINEで受け付けます。最新情報も、LINEでいち早くお知らせします。ご質問もお気軽にどうぞ。</p>
+      <p data-rv>プレオープンはご好評につき追加枠を公式LINEで受付中です。最新情報も、LINEでいち早くお知らせします。ご質問もお気軽にどうぞ。</p>
       <div class="acts" style="margin-top:2.2rem" data-rv>
         <a class="btn btn-y" href="https://lin.ee/ShvPHxf" target="_blank" rel="noopener" data-magnet>公式LINEに登録する <span class="arrow">↗</span></a>
         <a class="btn btn-line" href="https://www.instagram.com/zero.base.sendai/" target="_blank" rel="noopener">Instagramを見る <span class="arrow">↗</span></a>
@@ -980,7 +1003,7 @@ html.lock{overflow:hidden}
 <!-- ▼▼▼ 画面下の固定バー ▼▼▼ -->
 <div class="bar" id="bar">
   <div class="bar-in">
-    <p>2027.1.10 グランドオープン<b>12.26〜 プレオープン無料開放</b></p>
+    <p>2027.1.10 グランドオープン<b>プレオープン 追加枠 受付中</b></p>
     <a class="btn btn-k" href="https://lin.ee/ShvPHxf" target="_blank" rel="noopener">LINEに登録する <span class="arrow">↗</span></a>
   </div>
 </div>
