@@ -370,9 +370,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pn-cap .to{color:var(--muted);font-weight:400}
 .pre-legend{margin-top:clamp(24px,3.4vw,36px);display:flex;align-items:center;gap:.6em;font-weight:900;font-size:clamp(.95rem,2.2vw,1.15rem)}
 .pre-legend i{display:inline-block;background:var(--accent);color:var(--accent-ink);font:800 .85em/1 var(--f-cd);font-style:normal;padding:.35em .6em}
+.pre-legend i.lg-full{background:#e3191f;color:#fff;margin-left:.8em}
 .pre-legend+.pre-sched{margin-top:10px}
 .pre-slots span.add{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);position:relative}
 .pre-slots span.add::before{content:"追加";font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:.62em;line-height:1;margin-right:.45em;vertical-align:.12em}
+.pre-slots span.full{border-color:#555;color:#777;background:transparent}
+.pre-slots span.full s{text-decoration-thickness:.08em}
+.pre-slots span.full::after{content:"満員";font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:.62em;line-height:1;margin-left:.45em;vertical-align:.12em;background:#e3191f;color:#fff;padding:.2em .4em}
 .pre-note{margin-top:14px;font-size:.78rem;color:var(--muted);text-align:center}
 @media(max-width:560px){.pre-sched li{grid-template-columns:1fr;gap:8px}.pre-day{justify-self:start;min-width:150px}.pre-slots{gap:6px}.pre-slots span{font-size:clamp(.88rem,4.2vw,1rem);padding:.4em .45em;border-width:1.5px}}
 /* オープンキャンペーン */
@@ -673,15 +677,15 @@ html.lock{overflow:hidden}
         <li>新しい自分を発見したい方</li>
       </ul>
     </div>
-    <p class="pre-legend" data-rv><i>追加</i>＝ 追加枠（各1時間）</p>
+    <p class="pre-legend" data-rv><i>追加</i>＝ 追加枠（各1時間）<i class="lg-full">満員</i>＝ 満員</p>
     <ul class="pre-sched" data-rv>
         <li><span class="pre-day">12.26<small>SAT</small></span><span class="pre-slots"><span>10:00-11:00</span><span>13:00-14:00</span></span></li>
         <li><span class="pre-day">12.27<small>SUN</small></span><span class="pre-slots"><span>13:00-14:00</span><span>15:00-16:00</span><span class="add">18:00-19:00</span></span></li>
         <li><span class="pre-day">12.29<small>TUE</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>14:00-15:00</span><span>16:00-17:00</span><span>18:00-19:00</span></span></li>
         <li><span class="pre-day">12.30<small>WED</small></span><span class="pre-slots"><span>9:00-10:00</span><span>11:00-12:00</span><span>14:00-15:00</span></span></li>
-        <li><span class="pre-day">1.4<small>MON</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
+        <li><span class="pre-day">1.4<small>MON</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>18:00-19:00</span><span class="full"><s>20:00-21:00</s></span></span></li>
         <li><span class="pre-day">1.5<small>TUE</small></span><span class="pre-slots"><span class="add">11:00-12:00</span><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
-        <li><span class="pre-day">1.6<small>WED</small></span><span class="pre-slots"><span>18:00-19:00</span><span>20:00-21:00</span></span></li>
+        <li><span class="pre-day">1.6<small>WED</small></span><span class="pre-slots"><span class="full"><s>18:00-19:00</s></span><span class="full"><s>20:00-21:00</s></span></span></li>
     </ul>
     <div class="pre-cta" data-rv>
       <p>追加枠も、公式LINEで<b>予約受付中！</b></p>
