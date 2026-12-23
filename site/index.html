@@ -377,6 +377,23 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pre-slots span.add::before{content:"追加";font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:.62em;line-height:1;margin-right:.45em;vertical-align:.12em}
 .pre-note{margin-top:14px;font-size:.78rem;color:var(--muted);text-align:center}
 @media(max-width:560px){.pre-sched li{grid-template-columns:1fr;gap:8px}.pre-day{justify-self:start;min-width:150px}.pre-slots{gap:6px}.pre-slots span{font-size:clamp(.88rem,4.2vw,1rem);padding:.4em .45em;border-width:1.5px}}
+/* スタッフ紹介 */
+.staff{display:grid;gap:clamp(20px,3vw,28px);margin-top:clamp(28px,4vw,44px)}
+@media(min-width:1000px){.staff{grid-template-columns:repeat(3,1fr)}}
+.staff-c{background:var(--soft);border-top:4px solid var(--accent);display:flex;flex-direction:column}
+.staff-c figure{aspect-ratio:4/5;overflow:hidden;background:#000}
+.staff-c img{width:100%;height:100%;object-fit:cover;display:block}
+.staff-b{padding:clamp(18px,2.6vw,28px);display:grid;gap:12px;align-content:start}
+.staff-role{justify-self:start;background:var(--accent);color:var(--accent-ink);font-size:.78rem;font-weight:900;padding:.3em .8em}
+.staff-name{font:italic 800 clamp(2.2rem,6vw,3rem)/1 var(--f-cd);letter-spacing:.02em}
+.staff-catch{color:var(--accent);font-weight:900;font-size:clamp(1.05rem,2.6vw,1.2rem);line-height:1.5}
+.staff-txt{display:grid;gap:.7em;font-size:.92rem;line-height:1.85}
+.staff-shout{font:italic 800 1.5rem/1 var(--f-cd);color:var(--accent)}
+.staff-race{display:grid;gap:10px;margin-top:6px;border-top:1px solid var(--line);padding-top:14px}
+.staff-race dt{font-size:.74rem;font-weight:900;letter-spacing:.08em;color:var(--muted)}
+.staff-race li{font-size:.88rem;line-height:1.6;margin-top:4px}
+.staff-race li b{display:block;color:var(--paper)}
+.staff-race li b::before{content:"★";color:var(--accent);margin-right:.3em}
 /* オープンキャンペーン */
 .cp{--red:#e3191f;margin-top:44px;background:var(--bone-ink);color:var(--paper);padding:clamp(18px,3vw,34px);display:grid;gap:clamp(14px,2vw,20px)}
 .cp-head{text-align:center;display:grid;gap:.2em;padding-block:.4em}
@@ -593,7 +610,7 @@ html.lock{overflow:hidden}
   <div class="w">
     <a class="hd-logo" href="#top" aria-label="ZERO BASE SENDAI トップへ"><img src="assets/logo-dark.webp" alt="ZERO BASE SENDAI" width="1019" height="727"></a>
     <nav class="hd-nav" aria-label="メインメニュー">
-      <a href="#preopen">Pre Open</a><a href="#concept">Concept</a><a href="#hyrox">HYROX</a><a href="#facility">Facility</a><a href="#why">Features</a><a href="#programs">Programs</a><a href="#price">Price</a><a href="#access">Access</a><a href="#parking">Parking</a><a href="#faq">FAQ</a>
+      <a href="#preopen">Pre Open</a><a href="#concept">Concept</a><a href="#hyrox">HYROX</a><a href="#facility">Facility</a><a href="#why">Features</a><a href="#programs">Programs</a><a href="#staff">Staff</a><a href="#price">Price</a><a href="#access">Access</a><a href="#parking">Parking</a><a href="#faq">FAQ</a>
       <a class="pill" href="https://lin.ee/ShvPHxf" target="_blank" rel="noopener">LINE登録</a>
     </nav>
     <div class="hd-r"><a class="hd-acc" href="#access">アクセス</a>
@@ -610,6 +627,7 @@ html.lock{overflow:hidden}
   <a href="#facility" style="--i:2">Facility <small>施設</small></a>
   <a href="#why" style="--i:3">Features <small>ジムの特徴</small></a>
   <a href="#programs" style="--i:4">Programs <small>トレーニング内容</small></a>
+  <a href="#staff" style="--i:5">Staff <small>スタッフ・トレーナー紹介</small></a>
   <a href="#price" style="--i:5">Price <small>料金プラン</small></a>
   <a href="#flow" style="--i:6">Flow <small>体験・入会の流れ</small></a>
   <a href="#access" style="--i:7">Access <small>営業時間・アクセス・駐車場</small></a>
@@ -833,6 +851,49 @@ html.lock{overflow:hidden}
 </section>
 
 
+<!-- ▼▼▼ スタッフ・トレーナー紹介 ▼▼▼ -->
+<!-- 写真は assets/staff-*.webp。写真の見える位置は img の object-position（横% 縦%）で調整する -->
+<section class="sec s-staff" id="staff">
+  <div class="ghost r" data-px="-.1" aria-hidden="true">STAFF</div>
+  <div class="w">
+    <p class="eyebrow" data-rv>Staff / Trainer</p>
+    <h2 class="h2 split">スタッフ・<br>トレーナー紹介</h2>
+    <div class="staff">
+      <article class="staff-c" data-rv>
+        <figure><img src="assets/staff-shun.webp" alt="SHUN" loading="lazy" width="666" height="1000" style="object-position:60% 25%"></figure>
+        <div class="staff-b">
+          <p class="staff-role">代表・トレーナー</p>
+          <h3 class="staff-name">SHUN</h3>
+          <p class="staff-catch">「ゼロから始める、大人の部活」</p>
+          <div class="staff-txt"><p>大人になっても夢中になれることがあり、仲間と一緒に成長できる場所をつくりたい。そんな想いからZERO BASE SENDAIを立ち上げました。</p><p>自身の23kgの減量経験を活かし、ダイエットや運動習慣づくり、HYROX大会への挑戦など、一人ひとりの目標をサポートします！</p><p>皆さんと一緒に楽しくトレーニングしましょう！</p></div>
+          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li></ul></dd></div></dl>
+        </div>
+      </article>
+      <article class="staff-c" data-rv>
+        <figure><img src="assets/staff-oyama.webp" alt="ブラボー大山" loading="lazy" width="668" height="1000" style="object-position:50% 30%"></figure>
+        <div class="staff-b">
+          <p class="staff-role">トレーナー</p>
+          <h3 class="staff-name">ブラボー大山</h3>
+          <p class="staff-catch">「HYROXの楽しさを一緒に体感しましょう！」</p>
+          <div class="staff-txt"><p>完璧よりも、まずは挑戦すること。そして、継続することを大切にしています。</p><p>基本動作や身体の使い方を丁寧に指導。初心者の方も大歓迎です！</p><p>仲間と一緒に楽しく成長していきましょう！</p><p class="staff-shout">ブラボー！！！！</p></div>
+          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li><li><b>2027.4 名古屋大会</b>Men's Pro Singles</li></ul></dd></div></dl>
+        </div>
+      </article>
+      <article class="staff-c" data-rv>
+        <figure><img src="assets/staff-ana.webp" alt="ANA" loading="lazy" width="1000" height="666" style="object-position:80% 30%"></figure>
+        <div class="staff-b">
+          <p class="staff-role">トレーナー</p>
+          <h3 class="staff-name">ANA</h3>
+          <p class="staff-catch">「運動こそ、最大の美容液」</p>
+          <div class="staff-txt"><p>運動を通じて、見た目だけではなく、いつまでも健康で、自分のやりたいことに挑戦できる身体づくりをサポートします。</p><p>「運動が苦手」「何から始めたらいいかわからない」そんな方も大歓迎！自分に合った運動に出会うことで、身体を動かす楽しさを感じていただけると思います。</p><p>ここは、誰かと比べる場所ではなく、自分のペースで成長できる場所。何歳からでも遅くありません！一緒に楽しみながら、自分史上最高の自分を目指しましょう！</p></div>
+          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.1 大阪大会</b>Women's Open Singles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Women's Open Singles</li><li><b>2027.4 名古屋大会</b>Women's Open Singles／Women's Pro Doubles</li></ul></dd></div></dl>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
 <!-- ▼▼▼ 体験・入会の流れ（予約サイト準備中のお知らせ） ▼▼▼ -->
 <section class="sec s-flow" id="flow">
   <div class="ghost r" data-px="-.12" aria-hidden="true">FLOW</div>
@@ -1023,7 +1084,7 @@ html.lock{overflow:hidden}
   <div class="w">
     <img src="assets/logo-dark.webp" alt="ZERO BASE SENDAI" loading="lazy" width="1019" height="727">
     <div>
-      <nav aria-label="フッターメニュー"><a href="#preopen">Pre Open</a><a href="#concept">Concept</a><a href="#hyrox">HYROX</a><a href="#facility">Facility</a><a href="#why">Features</a><a href="#programs">Programs</a><a href="#price">Price</a><a href="#access">Access</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="フッターメニュー"><a href="#preopen">Pre Open</a><a href="#concept">Concept</a><a href="#hyrox">HYROX</a><a href="#facility">Facility</a><a href="#why">Features</a><a href="#programs">Programs</a><a href="#staff">Staff</a><a href="#price">Price</a><a href="#access">Access</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
       <p style="margin-top:14px">ZERO BASE SENDAI（ゼロベース センダイ）｜〒983-0043 宮城県仙台市宮城野区萩野町1丁目19−14 近江ビル1F</p>
     </div>
     <div class="ft-meta">
