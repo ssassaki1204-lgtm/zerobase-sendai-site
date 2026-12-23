@@ -389,7 +389,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .staff-catch{color:var(--accent);font-weight:900;font-size:clamp(1.05rem,2.6vw,1.2rem);line-height:1.5}
 .staff-txt{display:grid;gap:.7em;font-size:.92rem;line-height:1.85}
 .staff-shout{font:italic 800 1.5rem/1 var(--f-cd);color:var(--accent)}
-.staff-race{display:grid;gap:10px;margin-top:6px;border-top:1px solid var(--line);padding-top:14px}
+.staff-name.jp{font-size:clamp(1.7rem,4.4vw,2.1rem);line-height:1.15}
+.staff-race{display:grid;gap:10px;align-content:start;margin:0 clamp(18px,2.6vw,28px);border-top:1px solid var(--line);padding:14px 0 clamp(18px,2.6vw,28px)}
+@media(min-width:1000px){.staff{grid-template-rows:auto auto auto;row-gap:0}.staff-c{display:grid;grid-row:span 3;grid-template-rows:subgrid}}
 .staff-race dt{font-size:.74rem;font-weight:900;letter-spacing:.08em;color:var(--muted)}
 .staff-race li{font-size:.88rem;line-height:1.6;margin-top:4px}
 .staff-race li b{display:block;color:var(--paper)}
@@ -866,18 +868,18 @@ html.lock{overflow:hidden}
           <h3 class="staff-name">SHUN</h3>
           <p class="staff-catch">「ゼロから始める、大人の部活」</p>
           <div class="staff-txt"><p>大人になっても夢中になれることがあり、仲間と一緒に成長できる場所をつくりたい。そんな想いからZERO BASE SENDAIを立ち上げました。</p><p>自身の23kgの減量経験を活かし、ダイエットや運動習慣づくり、HYROX大会への挑戦など、一人ひとりの目標をサポートします！</p><p>皆さんと一緒に楽しくトレーニングしましょう！</p></div>
-          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li></ul></dd></div></dl>
         </div>
+        <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li></ul></dd></div></dl>
       </article>
       <article class="staff-c" data-rv>
         <figure><img src="assets/staff-oyama.webp" alt="ブラボー大山" loading="lazy" width="668" height="1000" style="object-position:50% 30%"></figure>
         <div class="staff-b">
           <p class="staff-role">トレーナー</p>
-          <h3 class="staff-name">ブラボー大山</h3>
+          <h3 class="staff-name jp">ブラボー大山</h3>
           <p class="staff-catch">「HYROXの楽しさを一緒に体感しましょう！」</p>
           <div class="staff-txt"><p>完璧よりも、まずは挑戦すること。そして、継続することを大切にしています。</p><p>基本動作や身体の使い方を丁寧に指導。初心者の方も大歓迎です！</p><p>仲間と一緒に楽しく成長していきましょう！</p><p class="staff-shout">ブラボー！！！！</p></div>
-          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li><li><b>2027.4 名古屋大会</b>Men's Pro Singles</li></ul></dd></div></dl>
         </div>
+        <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.11 韓国ソウル大会</b>Men's Open Doubles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Men's Open Singles／Men's Open Doubles</li><li><b>2027.4 名古屋大会</b>Men's Pro Singles</li></ul></dd></div></dl>
       </article>
       <article class="staff-c" data-rv>
         <figure><img src="assets/staff-ana.webp" alt="ANA" loading="lazy" width="1000" height="666" style="object-position:80% 30%"></figure>
@@ -886,8 +888,8 @@ html.lock{overflow:hidden}
           <h3 class="staff-name">ANA</h3>
           <p class="staff-catch">「運動こそ、最大の美容液」</p>
           <div class="staff-txt"><p>運動を通じて、見た目だけではなく、いつまでも健康で、自分のやりたいことに挑戦できる身体づくりをサポートします。</p><p>「運動が苦手」「何から始めたらいいかわからない」そんな方も大歓迎！自分に合った運動に出会うことで、身体を動かす楽しさを感じていただけると思います。</p><p>ここは、誰かと比べる場所ではなく、自分のペースで成長できる場所。何歳からでも遅くありません！一緒に楽しみながら、自分史上最高の自分を目指しましょう！</p></div>
-          <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.1 大阪大会</b>Women's Open Singles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Women's Open Singles</li><li><b>2027.4 名古屋大会</b>Women's Open Singles／Women's Pro Doubles</li></ul></dd></div></dl>
         </div>
+        <dl class="staff-race"><div><dt>HYROX出場歴</dt><dd><ul><li><b>2026.1 大阪大会</b>Women's Open Singles</li></ul></dd></div><div><dt>今後の出場予定</dt><dd><ul><li><b>2027.1 大阪大会</b>Women's Open Singles</li><li><b>2027.4 名古屋大会</b>Women's Open Singles／Women's Pro Doubles</li></ul></dd></div></dl>
       </article>
     </div>
   </div>
