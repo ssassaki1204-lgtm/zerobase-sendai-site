@@ -449,6 +449,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .park-warn li{padding-left:1.2em;text-indent:-1.2em}
 .park-warn li::before{content:"※ "}
 .park-warn .hl{color:#d0161c}
+.park-maps{display:grid;gap:12px;margin-top:18px}
+@media(min-width:800px){.park-maps{grid-template-columns:1fr 1fr}}
+.park-maps .btn{justify-content:space-between}
+.park-maps small{display:inline-block;background:#1450d8;color:#fff;font-weight:900;font-size:.85em;padding:.15em .45em;margin-right:.6em;border-radius:3px}
 .map{margin-top:20px;aspect-ratio:16/9;width:100%;border:0;filter:grayscale(1) contrast(1.05)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 
@@ -953,6 +957,10 @@ html.lock{overflow:hidden}
       <div class="park-imgs">
         <figure><a href="assets/parking-guide.webp" target="_blank" rel="noopener"><img src="assets/parking-guide.webp" width="1096" height="1435" loading="lazy" alt="駐車場のご案内。P1 小野寺駐車場（8番・9番）とP2 石森駐車場（6番）の位置と、ジムまでの道順の地図"></a><figcaption>タップで拡大できます</figcaption></figure>
         <figure><a href="assets/parking-detail.webp" target="_blank" rel="noopener"><img src="assets/parking-detail.webp" width="1122" height="1402" loading="lazy" alt="駐車場の詳細。P1 小野寺駐車場は8番・9番、P2 石森駐車場は6番の区画"></a><figcaption>タップで拡大できます</figcaption></figure>
+      </div>
+      <div class="park-maps">
+        <a class="btn btn-k" href="https://maps.app.goo.gl/MJqc36BHXMfacUcs6" target="_blank" rel="noopener"><span><small>P1</small>小野寺駐車場はこちら</span> <span class="arrow">↗</span></a>
+        <a class="btn btn-k" href="https://maps.app.goo.gl/ToxZx7vEmP95iefBA" target="_blank" rel="noopener"><span><small>P2</small>石森駐車場はこちら</span> <span class="arrow">↗</span></a>
       </div>
     </div>
   </div>
