@@ -314,6 +314,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media(min-width:800px){.plans{grid-template-columns:repeat(3,1fr)}}
 .subplans{display:grid;gap:14px;margin-top:14px}
 @media(min-width:800px){.subplans{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.subplans{grid-template-columns:repeat(3,1fr)}}
 .sub h3{font-size:1.05rem}
 .rows{margin-top:12px;font-size:.88rem}
 .rows li{display:grid;grid-template-columns:1fr auto;gap:.2em 1em;padding:.8em 0;border-top:1px solid var(--bone-line);align-items:baseline}
@@ -407,6 +408,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cp-bar .no{display:inline-grid;place-items:center;width:1.4em;height:1.4em;border:.12em solid currentColor;border-radius:50%;font:italic 800 .78em/1 var(--f-cd)}
 .cp-bar .badge{margin-left:auto;background:var(--red);color:#fff;border-radius:999px;padding:.2em .85em;font-size:.62em;letter-spacing:.04em}
 .cp>*,.cp-plans>*{min-width:0}
+.cp-sub{margin:0 clamp(14px,2.6vw,28px) clamp(14px,2.4vw,22px);padding-top:12px;border-top:1px dashed var(--bone-line);font-size:clamp(.85rem,2vw,.98rem);font-weight:700;line-height:1.6}
 .cp-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 20px;padding:clamp(14px,2.4vw,24px) clamp(14px,2.6vw,28px)}
 .cp-row .what{display:grid;gap:.5em;justify-items:start}
 .cp-row .what b{font-size:clamp(1.05rem,2.6vw,1.5rem);font-weight:900;line-height:1.3}
@@ -935,6 +937,7 @@ html.lock{overflow:hidden}
             <div class="what"><b>ビジター<wbr>通常料金</b><span class="cp-pill">初回体験のみ</span></div>
             <div class="cp-val"><span class="cp-was"><s>4,000</s>円</span><span class="cp-now">2,000<small>円</small></span></div>
           </div>
+          <p class="cp-sub">※2回目以降の方は、ビジター料金（1回 4,000円）でのご利用となります。</p>
         </div>
 
         <div class="cp-box">
@@ -964,13 +967,19 @@ html.lock{overflow:hidden}
       <h3 class="std-h" data-rv>その他の料金</h3>
       <div class="subplans">
         <article class="card-l sub" data-rv>
+          <span class="lbl">Visitor</span><h3>ビジター</h3>
+          <ul class="rows">
+            <li><span>1回</span><b>¥4,000</b><small>60分のセミパーソナル／会員でない方・2回目以降の方</small></li>
+          </ul>
+        </article>
+        <article class="card-l sub" data-rv style="--i:1">
           <span class="lbl">Ticket</span><h3>回数券</h3>
           <ul class="rows">
             <li><span>5回</span><b>¥20,000</b><small>有効期限 2か月／1回あたり ¥4,000</small></li>
             <li><span>10回</span><b>¥30,000</b><small>有効期限 4か月／1回あたり ¥3,000</small></li>
           </ul>
         </article>
-        <article class="card-l sub" data-rv style="--i:1">
+        <article class="card-l sub" data-rv style="--i:2">
           <span class="lbl">Option / Fee</span><h3>オプション・入会金</h3>
           <ul class="rows">
             <li><span>自主練し放題</span><b>+¥6,000</b><small>月額プランに追加／最低2か月以上のご契約</small></li>
