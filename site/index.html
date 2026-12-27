@@ -408,6 +408,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cp-bar .no{display:inline-grid;place-items:center;width:1.4em;height:1.4em;border:.12em solid currentColor;border-radius:50%;font:italic 800 .78em/1 var(--f-cd)}
 .cp-bar .badge{margin-left:auto;background:var(--red);color:#fff;border-radius:999px;padding:.2em .85em;font-size:.62em;letter-spacing:.04em}
 .cp>*,.cp-plans>*{min-width:0}
+.cp-save{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.1em .35em;background:var(--red);color:#fff;text-align:center;padding:.55em .8em .6em;font-weight:900;font-size:clamp(1rem,2.6vw,1.35rem);line-height:1.2}
+.cp-save b{font:italic 800 clamp(2.4rem,7vw,3.6rem)/1 var(--f-cd);color:var(--accent);font-variant-numeric:tabular-nums}
+.cp-save b small{font-size:.45em;margin-left:.05em}
+.cp-save .big{font-size:1.25em}
+.cp-save .calc{flex-basis:100%;font-size:.62em;font-weight:700;opacity:.9;margin-top:.2em}
 .cp-sub{margin:0 clamp(14px,2.6vw,28px) clamp(14px,2.4vw,22px);padding-top:12px;border-top:1px dashed var(--bone-line);font-size:clamp(.85rem,2vw,.98rem);font-weight:700;line-height:1.6}
 .cp-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 20px;padding:clamp(14px,2.4vw,24px) clamp(14px,2.6vw,28px)}
 .cp-row .what{display:grid;gap:.5em;justify-items:start}
@@ -932,16 +937,8 @@ html.lock{overflow:hidden}
         <div class="cp-head"><span class="en">ZERO BASE SENDAI</span><h3>オープンキャンペーン</h3></div>
 
         <div class="cp-box">
-          <p class="cp-bar"><span class="no">1</span>初回体験60分<span class="badge">1.10 グランドオープン後〜</span></p>
-          <div class="cp-row">
-            <div class="what"><b>ビジター<wbr>通常料金</b><span class="cp-pill">初回体験のみ</span></div>
-            <div class="cp-val"><span class="cp-was"><s>4,000</s>円</span><span class="cp-now">2,000<small>円</small></span></div>
-          </div>
-          <p class="cp-sub">※2回目以降の方は、ビジター料金（1回 4,000円）でのご利用となります。</p>
-        </div>
-
-        <div class="cp-box">
-          <p class="cp-bar"><span class="no">2</span>入会キャンペーン<span class="badge">先着30名限定</span></p>
+          <p class="cp-bar"><span class="no">1</span>入会キャンペーン<span class="badge">先着30名限定</span></p>
+          <p class="cp-save"><span>入会金＋3か月の月会費で</span><b>11,500<small>円</small></b><span class="big">もお得<span class="ex">！</span></span><small class="calc">（入会金 5,500円＋月会費 2,000円×3か月）</small></p>
           <div class="cp-row">
             <div class="what"><b class="lg">入会金</b></div>
             <div class="cp-val"><span class="cp-was">通常 <s>5,500</s>円</span><span class="cp-now">0<small>円</small></span></div>
@@ -959,6 +956,15 @@ html.lock{overflow:hidden}
               <li>入会から6か月以内に退会された場合は、キャンペーン適用分の差額を別途いただきます。</li>
             </ul>
           </div>
+        </div>
+
+        <div class="cp-box">
+          <p class="cp-bar"><span class="no">2</span>初回体験60分<span class="badge">1.10 グランドオープン後〜</span></p>
+          <div class="cp-row">
+            <div class="what"><b>ビジター<wbr>通常料金</b><span class="cp-pill">初回体験のみ</span></div>
+            <div class="cp-val"><span class="cp-was"><s>4,000</s>円</span><span class="cp-now">2,000<small>円</small></span></div>
+          </div>
+          <p class="cp-sub">※2回目以降の方は、ビジター料金（1回 4,000円）でのご利用となります。</p>
         </div>
 
         <p class="cp-foot">2027年1月10日（日）グランドオープン<span class="ex">！</span></p>
