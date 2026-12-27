@@ -468,6 +468,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .park-warn li{padding-left:1.2em;text-indent:-1.2em}
 .park-warn li::before{content:"※ "}
 .park-warn .hl{color:#d0161c}
+.bike-img{margin-top:18px;max-width:760px}
+.bike-img a{display:block;border:2px solid var(--accent)}
+.bike-img img{display:block;width:100%;height:auto}
+.bike-img figcaption{font-size:.78rem;color:var(--bone-muted);text-align:center;padding:.6em}
 .park-maps{display:grid;gap:12px;margin-top:18px}
 @media(min-width:800px){.park-maps{grid-template-columns:1fr 1fr}}
 .park-maps .btn{justify-content:space-between}
@@ -1005,7 +1009,7 @@ html.lock{overflow:hidden}
       <div class="card-l" data-rv style="--i:1">
         <span class="lbl">Address</span>
         <p class="addr">〒983-0043<br>宮城県仙台市宮城野区萩野町1丁目19−14<br>近江ビル1F</p>
-        <dl class="kv"><div><dt>電車</dt><dd>宮城野原駅から徒歩8分</dd></div><div><dt>車</dt><dd>ジム専用駐車場 3台<br><small>P1 小野寺駐車場 8番・9番／P2 石森駐車場 6番</small></dd></div><div><dt>オープン</dt><dd>2027年1月10日（日）グランドオープン<br>プレオープン 12月26日（土）〜</dd></div></dl>
+        <dl class="kv"><div><dt>電車</dt><dd>宮城野原駅から徒歩8分</dd></div><div><dt>自転車</dt><dd>ジム横に駐輪場あり（<a href="#bicycle">駐輪場のご案内</a>）</dd></div><div><dt>車</dt><dd>ジム専用駐車場 3台<br><small>P1 小野寺駐車場 8番・9番／P2 石森駐車場 6番</small></dd></div><div><dt>オープン</dt><dd>2027年1月10日（日）グランドオープン<br>プレオープン 12月26日（土）〜</dd></div></dl>
         <iframe class="map" title="ZERO BASE SENDAI の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?cid=5868064482876122627&output=embed"></iframe>
         <div class="acts">
           <a class="btn btn-k" href="https://maps.app.goo.gl/Eqc7rrnPTwpS5SVy7" target="_blank" rel="noopener">Google Mapで開く <span class="arrow">↗</span></a>
@@ -1025,6 +1029,13 @@ html.lock{overflow:hidden}
         <a class="btn btn-k" href="https://maps.app.goo.gl/MJqc36BHXMfacUcs6" target="_blank" rel="noopener"><span><small>P1</small>小野寺駐車場はこちら</span> <span class="arrow">↗</span></a>
         <a class="btn btn-k" href="https://maps.app.goo.gl/ToxZx7vEmP95iefBA" target="_blank" rel="noopener"><span><small>P2</small>石森駐車場はこちら</span> <span class="arrow">↗</span></a>
       </div>
+    </div>
+    <!-- 駐輪場のご案内（画像は assets/bicycle.webp） -->
+    <div class="park bike" id="bicycle" data-rv>
+      <p class="eyebrow">Bicycle</p>
+      <h3>駐輪場のご案内</h3>
+      <p class="park-lead">自転車でお越しの方は、ジム横の<b>黄色の範囲</b>に自転車を止めてください。</p>
+      <figure class="bike-img"><a href="assets/bicycle.webp" target="_blank" rel="noopener"><img src="assets/bicycle.webp" width="1400" height="1050" loading="lazy" alt="ジム横の駐輪場。壁に「駐輪場」の表示があり、黄色の範囲に自転車を止める"></a><figcaption>タップで拡大できます</figcaption></figure>
     </div>
   </div>
 </section>
