@@ -35,6 +35,9 @@
 - トップページ（`/`・`/index.html`）は `firebase.json` で `Cache-Control: no-cache` にしてあり、公開後すぐ最新版が表示される（2026-12-10〜）。それ以前に開いたブラウザには古い版が残ることがあるので、そのときは `?1` などを付けたURLで確認する
 
 ## 編集時の注意
+- 予約サイトは hacomono（`https://zerobase.hacomono.jp`、実ページを確認済み）。初回体験の予約: `/reserve/schedule/1/2/?trial=true`、入会手続き: `/contract/plan/`
+- 通常料金表は画像（`assets/price-list.webp`、オーナー支給）。料金が変わったら画像・`alt`・オープンキャンペーン・初回体験・FAQ をまとめて直す
+- `.from-open` は2027/1/10 0:00（日本時間）から表示、`.till-open` はそれまで表示（`<body>` 直後のスクリプトで切り替え）
 - 同じ情報がページ内の複数箇所にある。変更するときは全箇所をまとめて直す（`EDIT_GUIDE.html` の4章を参照）
   - オープン時期（`12月下旬` / `2026.12`）、公式LINE（`lin.ee/ShvPHxf`）、Instagram（`zero.base.sendai`）、メール（`info@zerobasegym.com`）、住所（`萩野町`）
   - ジム名・住所・オープン時期が変わったら、`<title>`、`description`、`application/ld+json` も直す
