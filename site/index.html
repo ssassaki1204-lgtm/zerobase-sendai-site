@@ -423,16 +423,11 @@ html:not(.opened) .from-open,html.opened .till-open{display:none!important}
 .cp-foot{word-break:keep-all}
 .std-h{margin-top:clamp(40px,6vw,64px);font-size:1.15rem;font-weight:700}
 .std-h small{display:block;font-size:.8rem;font-weight:500;color:var(--bone-muted);margin-top:.3em}
-.std-h+.jishu{margin-top:14px}
 .cp-limit b{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:.25em 1.1em;font-size:clamp(1.1rem,3.4vw,1.6rem);font-weight:900;line-height:1.3;margin-top:.4em}
 .cp-limit small{display:block;font-size:.82rem;margin-top:.4em}
 .price-img{margin:14px auto 0;max-width:680px}
 .price-img img{display:block;width:100%;height:auto}
 .price-img figcaption{font-size:.78rem;color:var(--bone-muted);text-align:center;padding:.6em}
-.jishu{display:grid;gap:.5em;font-size:.92rem;font-weight:700;line-height:1.6}
-.jishu li{padding-left:1.2em;text-indent:-1.2em}
-.jishu li::before{content:"・";display:inline-block;width:1.2em;text-indent:0}
-.cp-row .cp-pill{word-break:keep-all}
 @media(max-width:560px){.cp-row .cp-pill{border-radius:14px;line-height:1.45}.cp-reco .cp-row{grid-template-columns:1fr}.cp-reco .cp-val{justify-items:start;text-align:left;border-left:0;padding-left:0}}
 @media(max-width:520px){.cp-head h3{font-size:min(1.55rem,7vw);gap:.35em}.cp-bar{font-size:1.15rem}.cp-mon>h4{font-size:1.3rem}.cp-plan .cp-now{font-size:2.6rem}.cp-foot{font-size:.95rem}.cp-row{gap:10px 12px}.cp-row .what b{font-size:1rem}.cp-row .what b.lg{font-size:1.6rem}.cp-pill{font-size:.78rem;padding:.25em .8em}.cp-val{padding-left:12px}.cp-now{font-size:2.9rem}.cp-was{font-size:.74rem}.cp-bar .badge{margin-left:0}}
 .fine li::before{content:"※ "}
@@ -839,7 +834,7 @@ html.lock{overflow:hidden}
       <article class="prog">
         <figure class="rvi"><img data-par=".1" src="assets/photo-floor.webp" alt="" loading="lazy" width="1086" height="1448"><figcaption>Option</figcaption><ul class="tags"><li>月額プラン会員限定</li><li>1日1枠 60分</li><li>完全予約制</li></ul></figure>
         <span class="en">Option</span>
-        <h3 class="split">自主練</h3>
+        <h3 class="split" id="jishuren">自主練</h3>
         <p data-rv>月額プラン会員の方だけが追加できるオプションです。1日1枠60分、月の利用回数に上限はありません。</p>
         <ul class="notes"><li>スタッフ在駐時間内のみ、完全予約制でご利用いただけます。</li><li>最低2か月の継続が必要です。</li><li>マシン・器具は、グループレッスンのお客様が優先です。</li></ul>
       </article>
@@ -924,7 +919,7 @@ html.lock{overflow:hidden}
         <div class="cp-box">
           <p class="cp-bar"><span class="no">1</span>入会金 無料</p>
           <div class="cp-row">
-            <div class="what"><b class="lg">入会金</b><span class="cp-pill">月2回・月4回・<wbr>月8回プラン</span></div>
+            <div class="what"><b class="lg">入会金</b><span class="cp-pill"><span style="white-space:nowrap">月2回・月4回・</span><wbr><span style="white-space:nowrap">月8回プラン</span></span></div>
             <div class="cp-val"><span class="cp-was">通常料金 5,500円</span><span class="cp-now">0<small>円</small></span></div>
           </div>
         </div>
@@ -960,9 +955,7 @@ html.lock{overflow:hidden}
           <li>月会費・自主練の特別料金は、対象のご契約を継続している間、永年適用されます。</li>
           <li>月2回プランのキャンペーン特典は、入会金無料のみです。</li>
           <li>キャンペーンでご入会の方は、最低3か月の継続をお願いします（月2回プランも含みます）。</li>
-          <li>自主練は、最低2か月の継続をお願いします。</li>
           <li>すでに事前入会された方にも、このキャンペーンを適用します。</li>
-          <li>「通常料金」は、キャンペーン対象外の方に適用する料金です。</li>
           <li>回数券・ビジター・初回体験は、先着30名の枠に含みません。</li>
         </ul>
         <p class="cp-foot">2027年1月10日（日）グランドオープン<span class="ex">！</span></p>
@@ -971,16 +964,8 @@ html.lock{overflow:hidden}
       <!-- 通常料金表（画像は assets/price-list.webp。料金が変わったら画像と alt の文章を両方直す） -->
       <h3 class="std-h" id="pricelist" data-rv>通常料金<small>キャンペーン対象外の方に適用する料金です（税込）</small></h3>
       <figure class="price-img" data-rv><a href="assets/price-list.webp" target="_blank" rel="noopener"><img src="assets/price-list.webp" width="1086" height="1448" loading="lazy" alt="ZERO BASE SENDAI 料金表（全て税込）。月額プラン（1回60分のグループレッスン）：レッスンのみ 月2回7,500円、月4回14,000円、月8回22,000円。自主練使い放題つき 月2回13,500円、月4回20,000円、月8回28,000円。入会金5,500円（入会時のみ）。自主練使い放題は月額＋6,000円。回数券・都度利用（入会金なし）：5回券20,000円（有効期限2か月）、10回券30,000円（有効期限4か月）、ビジター1回4,400円、初回体験60分2,000円。"></a><figcaption>タップで拡大できます</figcaption></figure>
-      <ul class="fine"><li>回数券・ビジターは、グループレッスンのご利用が対象です。自主練オプションは追加できません。</li></ul>
+      <ul class="fine"><li>回数券・ビジターは、グループレッスンのご利用が対象です。自主練オプションは追加できません。</li><li>自主練のくわしいご利用条件は、<a href="#jishuren">こちら</a>をご覧ください。</li></ul>
 
-      <h3 class="std-h" data-rv>自主練使い放題のご利用条件</h3>
-      <ul class="card-l jishu" data-rv>
-        <li>月額プラン会員の方だけが追加できるオプションです。</li>
-        <li>完全予約制で、スタッフ在駐時間内のご利用となります。</li>
-        <li>1日1枠60分。月あたりの利用回数に上限はありません。</li>
-        <li>最低2か月の継続をお願いします。</li>
-        <li>マシン・器具は、グループレッスンのお客様が優先です。</li>
-      </ul>
       <div class="acts" data-rv><a class="btn btn-k" href="https://zerobase.hacomono.jp/reserve/schedule/1/2/?trial=true" target="_blank" rel="noopener">初回体験を予約する <span class="arrow">↗</span></a><a class="btn btn-k from-open" href="https://zerobase.hacomono.jp/contract/plan/" target="_blank" rel="noopener">入会手続きへ <span class="arrow">↗</span></a></div>
     </div>
   </div>
@@ -1007,7 +992,7 @@ html.lock{overflow:hidden}
             <div class="ticks" aria-hidden="true"><span style="left:5.56%">6</span><span style="left:22.22%">9</span><span style="left:38.89%">12</span><span style="left:55.56%">15</span><span style="left:72.22%">18</span><span style="left:88.89%">21</span></div>
           </div>
         </div>
-        <ul class="fine"><li>完全予約制です。</li><li>自主練は、営業時間内のスタッフ在駐時間のみ利用可能です。</li><li>自主練も完全予約制です。</li><li>マシン・器具は、グループレッスンのお客様が優先です。</li></ul>
+        <ul class="fine"><li>完全予約制です。</li></ul>
       </div>
       <div class="card-l" data-rv style="--i:1">
         <span class="lbl">Address</span>
@@ -1054,11 +1039,8 @@ html.lock{overflow:hidden}
       <details open><summary>運動初心者でも参加できますか？</summary><p>はい。運動初心者の方から大会出場を目指す方まで、自分のペースで取り組めます。セミパーソナル形式なので、トレーナーが様子を見ながら進めます。みんなで一緒に汗をかきましょう。</p></details>
       <details><summary>HYROX（ハイロックス）とは何ですか？</summary><p>「走る<span class="x">×</span>トレーニング」のフィットネスレースです。1kmのランと1種目のワークアウトを交互に8回繰り返し、合計8kmのランと8種目に挑戦します。</p></details>
       <details><summary>大会に出るつもりがなくても通えますか？</summary><p>もちろんです。運動不足の解消、ダイエット、仲間づくりなど、通う目的は人それぞれです。</p></details>
-      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。初回体験は<a href="https://zerobase.hacomono.jp/reserve/schedule/1/2/?trial=true" target="_blank" rel="noopener">予約ページ</a>からご予約ください。最新の空き状況も、予約ページでご確認いただけます。</p></details>
-      <details><summary>初回体験はどんな内容ですか？</summary><p>60分 2,000円（税込）で、「初回体験クラス」または「ビギナークラス」にご参加いただけます（ミドルクラスは対象外です）。お一人様1回限りです。無料プレオープンに参加された方も、有料の初回体験が初めてならご利用いただけます。</p></details>
-      <details><summary>キャンペーンの特別料金はいつまで続きますか？</summary><p>月会費と自主練の特別料金は、対象のご契約を継続している間、永年適用されます。先着30名様限定（事前入会済みの方も含む）で、最低3か月の継続をお願いしています。</p></details>
-      <details><summary>自主練はいつできますか？</summary><p>スタッフ在駐時間内に、完全予約制で1日1枠60分ご利用いただけます。月あたりの利用回数に上限はありません。月額プラン会員の方だけが追加できるオプションで、回数券・ビジターの方はご利用いただけません。</p></details>
-      <details><summary>使わなかった回数は繰り越せますか？</summary><p>月額プランの未利用回数は、翌月に繰り越しできません。</p></details>
+      <details><summary>予約は必要ですか？</summary><p>はい、完全予約制です。初回体験は<a href="https://zerobase.hacomono.jp/reserve/schedule/1/2/?trial=true" target="_blank" rel="noopener">予約ページ</a>からご予約ください。</p></details>
+      <details><summary>自主練はいつできますか？</summary><p>営業時間内の、スタッフ在駐時間にご利用いただけます。くわしくは<a href="#jishuren">自主練のご案内</a>をご覧ください。</p></details>
       <details><summary>駐車場はありますか？</summary><p>ジム専用の駐車場を3台分ご用意しております（P1 小野寺駐車場 8番・9番／P2 石森駐車場 6番）。場所は<a href="#parking">駐車場のご案内</a>をご覧ください。駐車場が埋まっている場合は、近隣のコインパーキングをご使用ください。近隣店舗の駐車場には駐車しないでください。</p></details>
       <details><summary>シャワーの設備はありますか？</summary><p>当ジムにはシャワー設備はございません。代わりに、ロッカー内にドライシャンプーをご用意しておりますので、ご自由にご使用ください。ご不便をおかけいたしますが、よろしくお願いいたします。</p></details>
     </div>
